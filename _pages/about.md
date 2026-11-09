@@ -20,3 +20,6 @@ Another line takes a cognitive perspective, comparing humans and LLMs on phenome
 Most recently, I have been studying LLM agents, asking whether they can [infer a model of their environment through interaction](https://arxiv.org/abs/2606.16576).
 
 I'm also a dogs lover, pop music fan, and a former [professional basketball player](https://www.fiba.basketball/en/players/167932-gili-lior).
+
+{: .notice--info}
+📣 **ISCOL 2026:** This year's Israeli Seminar on Computational Linguistics (ISCOL) will be hosted at the Hebrew University, and I'm part of the organizing committee! Check out the [conference website](https://iscol-meeting.github.io/iscol2026/) for more details.
