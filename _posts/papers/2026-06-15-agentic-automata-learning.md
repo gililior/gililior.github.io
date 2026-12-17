@@ -1,7 +1,7 @@
 ---
 title: "Can Agents Infer Environment from Interaction? Evidence from Agentic Automata Learning"
 authors: Reef Menaged, <b>Gili Lior</b>, Shauli Ravfogel, Roee Aharoni, Gabriel Stanovsky
-venue: Under review for ICLR 2027
+venue: Accepted to ICLR 2027 (24% acceptance)
 bib: NONE
 bib-ext: NONE
 pdf: NONE
